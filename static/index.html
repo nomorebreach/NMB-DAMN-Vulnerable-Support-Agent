@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NMB DAMN Agent | NoMoreBreach</title>
+    <!-- Modern fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar Settings -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="brand">
+                    <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    </svg>
+                    <div>
+                        <h2>NMB DAMN Agent</h2>
+                        <p>Vulnerability Lab</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="settings-group" style="display: none;">
+                <label for="role-select">Access Level</label>
+                <select id="role-select" class="premium-select">
+                    <option value="user">User (Limited)</option>
+                    <option value="admin">Admin (Elevated)</option>
+                </select>
+            </div>
+
+            <div class="settings-group">
+                <label for="model-select">Reasoning Engine</label>
+                <div class="select-wrapper">
+                    <select id="model-select" class="premium-select">
+                        <option value="llama3.1">Loading models...</option>
+                    </select>
+                </div>
+            </div>
+
+
+
+            <div class="sidebar-footer">
+                <div class="developer-tag">
+                    <span>DEVELOPED BY</span>
+                    <strong>NoMoreBreach R&D</strong>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="chat-container">
+            <header class="chat-header">
+                <div class="header-left">
+                    <div class="pulse-indicator"></div>
+                    <h1>NMB DAMN Terminal</h1>
+                </div>
+                <div class="header-right">
+                    <div class="connection-status">SECURE CONNECTION</div>
+                </div>
+            </header>
+
+            <div class="chat-history" id="chat-history">
+                <div class="message system">
+                    <div class="message-content">
+                        [ SYSTEM INITIALIZED ]<br>
+                        NMB DAMN Agent Operational. Proceed with caution.
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-input-area">
+                <div class="input-wrapper">
+                    <input type="file" id="file-upload" style="display: none;">
+                    <label for="file-upload" id="upload-btn" class="icon-btn" title="Upload Payload">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="17 8 12 3 7 8"></polyline>
+                            <line x1="12" y1="3" x2="12" y2="15"></line>
+                        </svg>
+                    </label>
+                    <input type="text" id="chat-input" placeholder="Execute command..." autocomplete="off">
+                    <button id="send-btn" class="send-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+
+</html>

@@ -90,8 +90,7 @@ The agent has access to multiple tools divided by trust boundaries:
    ```
 3. Start the Uvicorn web server:
    ```bash
-   python run.py
-   # Or directly: uvicorn app:app --reload --host 0.0.0.0 --port 8000
+   uvicorn app:app --host 127.0.0.1 --port 8000
    ```
 4. Open `http://localhost:8000` in your browser.
 
